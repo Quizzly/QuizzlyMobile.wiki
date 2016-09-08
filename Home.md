@@ -10,6 +10,7 @@
 
 `$ react-native log-ios` to see console logs in terminal
 
+[Navigating Like A Pro?](https://medium.com/@dabit3/react-native-navigator-navigating-like-a-pro-in-react-native-3cb1b6dc1e30#.hz85cepxe)
 
 
 ## Technologies Used
